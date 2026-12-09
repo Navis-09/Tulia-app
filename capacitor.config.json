@@ -1,0 +1,9 @@
+{
+  "appId": "com.navis.tulia",
+  "appName": "Tulia",
+  "webDir": "dist",
+  "server": {
+    "url": "https://tulia-app.vercel.app",
+    "cleartext": false
+  }
+}
